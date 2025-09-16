@@ -47,7 +47,7 @@ class ArrayStack {
 
 	public int pop() {
 		if (isEmpty()) {
-			System.out.println("StackUnderflow");
+			System.err.println("StackUnderflow");
 			return -1;
 		}
 		if (top < arr.length / 2) {
@@ -62,7 +62,7 @@ class ArrayStack {
 
 	public int peek() {
 		if (isEmpty()) {
-			System.out.println("StackUnderFlow");
+			System.err.println("StackUnderFlow");
 			return -1;
 		} else {
 			return arr[top];
@@ -71,7 +71,7 @@ class ArrayStack {
 
 	public void display() {
 		if (isEmpty()) {
-			System.out.println("StackUnderFlow");
+			System.err.println("StackUnderFlow");
 		} else {
 			for (int i = 0; i <= top; i++) {
 				System.out.print(arr[i] + " ");
